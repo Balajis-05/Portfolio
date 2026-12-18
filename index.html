@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Balaji – DevOps Engineer Portfolio</title>
+<meta name="claude:search" content="An example one-page portfolio for a DevOps engineer. It has an intro, skills grouped by area, three sample projects with a CI/CD pipeline diagram, and a contact section. Dark terminal-style look with a light mode. Also called a developer resume site or personal tech portfolio.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f6f8fa;--card:#fff;--text:#1f2328;--muted:#59636e;--accent:#0969da;--border:#d1d9e0;--code:#eef1f4;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1117;--card:#161b22;--text:#e6edf3;--muted:#9198a1;--accent:#58a6ff;--border:#30363d;--code:#1f252d}}
+:root[data-theme="dark"]{--bg:#0d1117;--card:#161b22;--text:#e6edf3;--muted:#9198a1;--accent:#58a6ff;--border:#30363d;--code:#1f252d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:860px;margin:0 auto;padding:24px 20px 48px}
+nav{display:flex;gap:18px;flex-wrap:wrap;padding:8px 0 24px;font-size:14px}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+h1{font-size:2.2rem;margin:0 0 6px}
+h2{font-size:1.25rem;margin:40px 0 14px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+h2::before{content:"$ ";color:var(--accent);font-family:ui-monospace,Menlo,Consolas,monospace}
+.mono{font-family:ui-monospace,Menlo,Consolas,monospace}
+.sub{color:var(--muted);margin:0 0 14px}
+.term{background:var(--code);border:1px solid var(--border);border-radius:8px;padding:12px 14px;font-size:14px;overflow-x:auto;white-space:pre}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:16px}
+.card h3{margin:0 0 6px;font-size:1.05rem}
+.card p{margin:0 0 10px;color:var(--muted);font-size:15px}
+.tag{display:inline-block;font-size:12px;padding:2px 8px;margin:0 4px 4px 0;border:1px solid var(--border);border-radius:99px;color:var(--accent);background:var(--code)}
+.pipe{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:13px}
+.pipe span{padding:6px 10px;border:1px solid var(--accent);border-radius:6px;background:var(--card)}
+.pipe i{color:var(--muted);font-style:normal}
+.bar{height:8px;background:var(--code);border-radius:4px;margin:4px 0 12px;overflow:hidden}
+.bar b{display:block;height:100%;background:var(--accent)}
+.sk{display:flex;justify-content:space-between;font-size:14px}
+footer{margin-top:48px;color:var(--muted);font-size:13px;text-align:center}
+</style>
+</head>
+<body>
+<main>
+<nav class="mono"><a href="#about">about</a><a href="#skills">skills</a><a href="#projects">projects</a><a href="#pipeline">pipeline</a><a href="#contact">contact</a></nav>
+
+<header id="about">
+<h1>Balaji</h1>
+<p class="sub">DevOps Engineer · CI/CD · Cloud · Automation</p>
+<div class="term mono">$ whoami
+balaji — I automate builds, ship reliable releases
+and keep infrastructure reproducible.
+$ uptime
+Open to junior DevOps / Cloud roles</div>
+</header>
+
+<section id="skills">
+<h2>skills</h2>
+<div class="grid">
+<div class="card"><h3>CI/CD</h3><span class="tag">GitHub Actions</span><span class="tag">Jenkins</span><span class="tag">GitLab CI</span></div>
+<div class="card"><h3>Containers</h3><span class="tag">Docker</span><span class="tag">Kubernetes</span><span class="tag">Helm</span></div>
+<div class="card"><h3>Cloud &amp; IaC</h3><span class="tag">AWS</span><span class="tag">Terraform</span><span class="tag">Ansible</span></div>
+<div class="card"><h3>Monitoring</h3><span class="tag">Prometheus</span><span class="tag">Grafana</span><span class="tag">ELK</span></div>
+<div class="card"><h3>Scripting</h3><span class="tag">Bash</span><span class="tag">Python</span><span class="tag">YAML</span></div>
+<div class="card"><h3>Version Control</h3><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">Branching flows</span></div>
+</div>
+<div style="margin-top:18px" class="card">
+<div class="sk"><span>Docker</span><span>85%</span></div><div class="bar"><b style="width:85%"></b></div>
+<div class="sk"><span>Linux</span><span>80%</span></div><div class="bar"><b style="width:80%"></b></div>
+<div class="sk"><span>CI/CD</span><span>75%</span></div><div class="bar"><b style="width:75%"></b></div>
+<div class="sk"><span>Terraform</span><span>65%</span></div><div class="bar" style="margin-bottom:0"><b style="width:65%"></b></div>
+</div>
+</section>
+
+<section id="projects">
+<h2>projects</h2>
+<div class="grid">
+<div class="card"><h3>CI/CD for a Flask App</h3><p>GitHub Actions pipeline that tests, builds a Docker image and deploys on every push to main.</p><span class="tag">GitHub Actions</span><span class="tag">Docker</span><span class="tag">AWS EC2</span><br><a href="#">View on GitHub →</a></div>
+<div class="card"><h3>Terraform AWS Stack</h3><p>VPC, subnets, EC2 and security groups defined as code with reusable modules and remote state.</p><span class="tag">Terraform</span><span class="tag">AWS</span><br><a href="#">View on GitHub →</a></div>
+<div class="card"><h3>Kubernetes Monitoring</h3><p>Deployed a sample app on a cluster with Prometheus and Grafana dashboards plus basic alerts.</p><span class="tag">Kubernetes</span><span class="tag">Prometheus</span><span class="tag">Grafana</span><br><a href="#">View on GitHub →</a></div>
+</div>
+</section>
+
+<section id="pipeline">
+<h2>pipeline</h2>
+<p class="sub">How I usually ship a change:</p>
+<div class="pipe mono"><span>commit</span><i>→</i><span>build</span><i>→</i><span>test</span><i>→</i><span>docker image</span><i>→</i><span>deploy</span><i>→</i><span>monitor</span></div>
+<div class="term mono" style="margin-top:14px">name: ci
+on: [push]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -r requirements.txt
+      - run: pytest
+      - run: docker build -t myapp:${{ github.sha }} .</div>
+</section>
+
+<section id="contact">
+<h2>contact</h2>
+<div class="card">
+<p>Let’s build something reliable together.</p>
+<a href="mailto:you@example.com">you@example.com</a> · <a href="#">GitHub</a> · <a href="#">LinkedIn</a>
+</div>
+</section>
+
+<footer class="mono">© Balaji · built with plain HTML &amp; CSS</footer>
+</main>
+</body>
+</html>
